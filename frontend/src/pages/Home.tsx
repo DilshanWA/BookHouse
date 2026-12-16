@@ -34,7 +34,7 @@ function Home() {
             Find the books you&apos;ll want to tell your friends about.
           </p>
           <div className="flex items-center gap-[25px]">
-            <a className={buttonClass} href="books">
+            <a className={buttonClass} href="/books">
               Explore the shelves <span aria-hidden="true">→</span>
             </a>
           </div>
