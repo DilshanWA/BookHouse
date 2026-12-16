@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useState } from 'react'
 import { getBooks } from '../../actions/books.actions'
 import BookCard from '../components/books/BookCard';
+import { Link } from 'react-router-dom'
 
 const buttonClass =
   'inline-flex min-h-[50px] items-center justify-center gap-[18px] rounded bg-green px-[23px] text-[13px] font-semibold text-white transition duration-150 hover:-translate-y-px hover:bg-[#203a2c]'
@@ -34,9 +35,9 @@ function Home() {
             Find the books you&apos;ll want to tell your friends about.
           </p>
           <div className="flex items-center gap-[25px]">
-            <a className={buttonClass} href="/books">
+            <Link className={buttonClass} to="/books">
               Explore the shelves <span aria-hidden="true">→</span>
-            </a>
+            </Link>
           </div>
         </div>
 
