@@ -30,14 +30,6 @@ app.use(compression());
 if (process.env.NODE_ENV !== "test") {
     app.use(morgan("dev"));
 }
-const limiter = rateLimit({
-    windowMs: 15 * 60 * 1000,
-    limit: 100,
-    standardHeaders: "draft-8",
-    legacyHeaders: false,
-});
-
-app.use("/api", limiter);
 
 app.get("/api/health", (req, res) => {
     res.status(200).json({
