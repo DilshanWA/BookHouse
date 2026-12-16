@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", Avenir, ui-sans-serif, system-ui, sans-serif;
+  --font-display: Georgia, ui-serif, serif;
+
+  --color-ink: #24251f;
+  --color-muted: #77776d;
+  --color-paper: #fbfaf6;
+  --color-green: #2e4b3b;
+  --color-orange: #e27e5f;
+  --color-line: #e9e6dd;
+}
+
+@layer base {
+  html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+}
