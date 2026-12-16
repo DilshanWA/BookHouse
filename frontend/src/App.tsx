@@ -38,7 +38,6 @@ function AppContent() {
           <Route path="/cart" element={<RentalCart />} />
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/rentals" element={<RentalOrders />} />
-          <Route path="/dashboard/covers" element={<AuthenticatedRoute><CoverDashboard /></AuthenticatedRoute>} />
           <Route path="/login" element={<PublicOnlyRoute><Login /></PublicOnlyRoute>} />
           <Route path="/signup" element={<PublicOnlyRoute><Signup /></PublicOnlyRoute>} />
           <Route path="*" element={<Navigate to="/" replace />} />
