@@ -7,7 +7,6 @@ import { RentalCartProvider } from './context/RentalCartProvider'
 import BookCatalog from './pages/BookCatalog'
 import BookDetails from './pages/BookDetails'
 import Checkout from './pages/Checkout'
-import CoverDashboard from './pages/CoverDashboard'
 import Home from './pages/Home'
 import Login from './pages/Login'
 import RentalCart from './pages/RentalCart'
@@ -20,11 +19,6 @@ function PublicOnlyRoute({ children }: { children: ReactNode }) {
   return user ? <Navigate to="/" replace /> : children
 }
 
-function AuthenticatedRoute({ children }: { children: ReactNode }) {
-  const { user, isLoading } = useAuth()
-  if (isLoading) return null
-  return user ? children : <Navigate to="/login" replace />
-}
 
 function AppContent() {
   return (
