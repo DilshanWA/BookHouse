@@ -46,11 +46,6 @@ function Navbar() {
           <NavLink to="/rentals" className={navClass}>
             My rentals
           </NavLink>
-          {user && (
-            <NavLink to="/dashboard/covers" className={navClass}>
-              Covers
-            </NavLink>
-          )}
         </div>
 
         <div className="flex items-center gap-[23px] max-[700px]:gap-[15px]">

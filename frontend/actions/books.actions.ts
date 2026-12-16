@@ -89,26 +89,11 @@ export const getBooks = async (query: BookQuery = {}): Promise<BookPage> => {
   };
 };
 
-export const createBook = async (bookData: {
-  title: string;
-  author: string;
-}) => {
-  const response = await api.post("/books", bookData);
-  return response.data;
-};
-
 export const deleteBook = async (id: string) => {
   const response = await api.delete(`/books/${id}`);
   return response.data;
 };
 
-export const uploadBookCover = async (bookId: string, cover: File): Promise<void> => {
-  const formData = new FormData();
-  formData.append('cover', cover);
-  await api.post(`/books/${encodeURIComponent(bookId)}/cover`, formData, {
-    headers: { 'Content-Type': 'multipart/form-data' },
-  });
-};
 
 export class BookNotFoundError extends Error {
   constructor() {
